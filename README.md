@@ -82,10 +82,6 @@ GOOGLE_API_KEY=your-google-api-key-here
 docker-compose up --build
 ```
 
-4. **Access the application**
-- Frontend: http://localhost:5173
-- Backend API: http://localhost:8000
-- Django Admin: http://localhost:8000/admin
 
 ### First-Time Setup
 
